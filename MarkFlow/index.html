@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>MarkFlow - Best Online Markdown to Rich Text Converter | Private & Secure</title>
+    <meta name="title" content="MarkFlow - Best Online Markdown to Rich Text Converter | Private & Secure">
+    <meta name="description" content="Convert Markdown to Rich Text (Word, PDF, DOCX) instantly. MarkFlow is a 100% private, browser-only Markdown editor with live preview. No data ever leaves your machine.">
+    <meta name="keywords" content="Markdown to Rich Text, Markdown converter, Markdown to Word, Markdown to PDF, private markdown editor, browser-based markdown, MarkFlow, Vlad Bacila">
+    <meta name="author" content="Vlad Bacila">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://markflow.vercel.app/">
+    <meta property="og:title" content="MarkFlow - Private Markdown Studio">
+    <meta property="og:description" content="A professional-grade, browser-only markdown editor. 100% private, zero data uploads, zero servers. Export to PDF and DOCX with one click.">
+    <meta property="og:image" content="https://markflow.vercel.app/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://markflow.vercel.app/">
+    <meta property="twitter:title" content="MarkFlow - Private Markdown Studio">
+    <meta property="twitter:description" content="A professional-grade, browser-only markdown editor. 100% private, zero data uploads, zero servers.">
+    <meta property="twitter:image" content="https://markflow.vercel.app/og-image.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://markflow.vercel.app/" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+        .markdown-body {
+            color: #374151; /* gray-700 */
+        }
+        .markdown-body pre {
+            background-color: #1f2937;
+            color: #f9fafb;
+            padding: 1.25rem;
+            border-radius: 0.75rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        .markdown-body code {
+            font-family: 'Fira Code', monospace;
+            font-size: 0.9em;
+            background-color: #f3f4f6;
+            padding: 0.2rem 0.4rem;
+            border-radius: 0.25rem;
+            color: #4338ca;
+        }
+        .markdown-body pre code {
+            background-color: transparent;
+            padding: 0;
+            color: inherit;
+        }
+        .markdown-body table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            color: #111827 !important; /* Force dark text */
+        }
+        .markdown-body th, .markdown-body td {
+            border: 1px solid #e5e7eb;
+            padding: 0.75rem;
+            color: #111827 !important; /* Force dark text for visibility */
+        }
+        .markdown-body th {
+            background-color: #f3f4f6;
+            font-weight: 600;
+        }
+        .markdown-body hr {
+            border: 0;
+            border-top: 1px solid #e5e7eb;
+            margin: 3rem 0; /* Creates the "two blank lines" visual effect */
+            height: 1px;
+        }
+        .markdown-body ul, .markdown-body ol {
+            margin-top: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        /* Hide scrollbars for a cleaner look but keep functionality */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="h-screen overflow-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
