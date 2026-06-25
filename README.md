@@ -19,16 +19,16 @@ MarkFlow is a lightweight, offline-first tool that converts Markdown to rich tex
 - **TypeScript** (86%) - Type-safe codebase
 - **HTML** (14%) - User interface
 
-## Installation
+## Installation - if you want to make it better or make it yours.
 
 ```bash
 git clone https://github.com/VladB-evs/MarkFlow.git
 cd MarkFlow
 ```
 
-## Usage
+## Usage - if you have no idea how to run it
 
-[Add usage instructions here based on your project setup]
+Follow this link [Mark Flow](https://mark-flow-one.vercel.app/)
 
 ## Privacy
 
@@ -44,7 +44,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-[Add your chosen license here]
+MIT License
 
 ## Support
 
